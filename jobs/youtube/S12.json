@@ -1,5 +1,10 @@
 {
  "video_id": "KQEk7KnP2uU",
  "synthetic": true,
- "description_prepend": "Full episode: https://youtu.be/y6zUGM1cUaw"
+ "description_prepend": "Full episode: https://youtu.be/y6zUGM1cUaw",
+ "done": true,
+ "result": {
+  "synthetic": "ok",
+  "description": "ok"
+ }
 }
