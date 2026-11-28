@@ -1,4 +1,4 @@
-# Dead Pixel daily production (one story episode + 3 shorts a day)
+# Dead Pixel production (3 shorts a day; one story episode every 2 days — order o005)
 
 Setup in a fresh session: attach repo felipin612/deadpixel-upload (push), clone it, run `bash studio/setup.sh`.
 
@@ -22,6 +22,11 @@ Settings in studio/voice.json. Narration is made for free by the GitHub Actions 
 4. gate.py rule R19 refuses any video whose narration/<ID>/ has no Chatterbox markers. Part 1 clips use the episode's folder.
 5. If the workflow fails twice: Kokoro bm_george as fallback for that day only, alert event + alert email, and R19 is the one rule allowed to fail that day (write it in compliance).
 
+
+## Order o005 (Felipe 28/11): priorities, episode cadence, retention
+- Priority: 1) YouTube Shorts and Instagram Reels (top), 2) TikTok (secondary, keep posting while R21 allows), 3) long YouTube episodes (lower frequency).
+- Long episode: one every 2 days, max 10:00. EP05 goes out 01/12; next episode 03/12, then 05/12, ... On non-episode days the run makes only the 3 shorts (+ Reels) and spends the extra time on their quality (hook, second beat, images). The Analista may propose going back to 1 a day only if episode data justifies it (views/retention), written in research doc r012.
+- Every short: strong hook from frame 1 (R6-R11), a new image + new fact by 5-8 s (R23), no intro or set-up line, a new image or reveal at least every ~5 s to the end, ending that pays off the hook. Each batch must try to beat the previous one: the Analista compares each new short against the last batch (views, average % viewed, audience retention at 25%/40%) in r012 and the Rastreador turns what works into rules. No content made just to fill the calendar.
 
 ## Felipe's email orders (studio/orders.json)
 At the start of every run (production, Analista, Rastreador) read the active orders in studio/orders.json and obey them; they come from Felipe through the verified mailbox task and take priority over the defaults in this file (never over the safety limits: no passwords/keys/payments, no deleting published content, no messages to anyone but Felipe, no off-topic content). If an order conflicts with a rule in rules.json, the order wins and the rule must carry enabled:false with disabled_by.
@@ -78,9 +83,9 @@ Progress is saved in `state/<YYYY-MM-DD>.json` ({"stage": ..., "done": [...], "p
 ## Steps
 0. Publish everything listed in ../PENDING.md first and tick it off.
 1. Run the Fix loop above (dashboard artifact slug 6fffd8bd-049e-490c-aa6b-da7200a14d8c, collection `research`). Nothing else starts until every fix is a rule in rules.json.
-2. Script: `epNN/script.md`, 14 scenes `## eNN`, 1,450-1,600 words, first person, English. Hook in the first sentence, one new lore clue, CTA at the end.
+2. Script: `epNN/script.md`, 14 scenes `## eNN`, 1,300-1,450 words (order o005: episode max 10:00), first person, English. Hook in the first sentence, one new lore clue, CTA at the end.
 3. Voice: Chatterbox default voice through the TTS workflow (section "Voice" above). Never Kokoro (except the documented fallback) and never ElevenLabs credits.
-   Build plan.json + shots.txt so the episode lands at 10:15 (intro logo 6 s + scenes + holds).
+   Build plan.json + shots.txt so the episode lands at 9:30-10:00, never over 10:00 (order o005: copy build_ep.py with TARGET <= 585 s; intro logo 6 s + scenes + holds).
 4. Scenes: new `engine/scenesNN.js` + `screensNN.js`, register in `engine/index.html`. Check with `stills.py` before rendering.
 5. Render with two `worker.py` processes (ports 8771/8772) sharing a job list: shorts first, the episode in parallel.
 6. Finish: `finish.py` (episode) and `finish_short.sh SNN "TITLE"` (shorts). Captions: Anton 68 px at 1080 wide, 3-word chunks, y = 68% of height, white with black outline, yellow for on-screen/dialogue lines; `CAP_BOX=1` adds a dark band when the background is busy or white text.

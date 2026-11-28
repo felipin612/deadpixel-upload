@@ -36,6 +36,15 @@
    "applied": "1) Todos los mails a Felipe (informes, avisos, respuestas) empiezan con 'Señor,' y lo tratan de 'señor', nunca 'Felipe'. 2) Informe de estado enviado por mail 28/11. 3) Pendiente S11/S12 hecho: jobs/youtube/S11.json (0-mGDO0icdo) y S12.json (KQEk7KnP2uU) con description_prepend EP04 + synthetic. 4) Cada run debe leer pending_next_runs del state del día anterior y del actual y hacerlos antes de producir; el progreso ya se guarda en state/<fecha>.json y las corridas programadas retoman solas.",
    "active": true,
    "expires": null
+  },
+  {
+   "id": "o005",
+   "date": "2026-11-28T18:26-03:00",
+   "from_message": "1a2240daeb883b7e",
+   "text": "YouTube Shorts: máxima prioridad. Instagram Reels: máxima prioridad. TikTok: prioridad secundaria, sin abandonarlo completamente. Episodios largos de YouTube: menor frecuencia. [...] publicar un episodio largo cada 1 o 2 días, con una duración máxima de 10 minutos. El resto de los esfuerzos deben concentrarse en producir Shorts y Reels de calidad [...] investigue y solucione el problema de abandono durante los primeros 6 a 11 segundos [...] No quiero que se produzca contenido simplemente por cumplir un calendario, sino que cada publicación busque mejorar los resultados anteriores.",
+   "applied": "1) Prioridad: YouTube Shorts + Instagram Reels > TikTok (sigue, con R21) > episodios largos. 2) Episodio largo cada 2 días, máximo 10:00 (TARGET <= 585 s, guion 1.300-1.450 palabras): EP05 01/12, siguiente 03/12, 05/12...; los días sin episodio solo 3 shorts + Reels con más trabajo en calidad. 3) Retención 0-11 s: R6-R11 y R23 siguen; además imagen nueva o revelación cada ~5 s y final que paga el gancho; encargo r012 en el dashboard para Analista/Rastreador (investigar, comparar cada lote con el anterior y convertir lo que funcione en reglas). 4) Decisiones por datos: el Analista compara cada lote con el anterior en r012. PRODUCTION.md actualizado.",
+   "active": true,
+   "expires": null
   }
  ]
 }
