@@ -1,4 +1,4 @@
-# Dead Pixel production (3 shorts a day; one story episode every 2 days — order o005)
+# Dead Pixel production (5 shorts on non-episode days, 3 on episode days; one story episode every 2 days — orders o005/o006)
 
 Setup in a fresh session: attach repo felipin612/deadpixel-upload (push), clone it, run `bash studio/setup.sh`.
 
@@ -27,6 +27,12 @@ Settings in studio/voice.json. Narration is made for free by the GitHub Actions 
 - Priority: 1) YouTube Shorts and Instagram Reels (top), 2) TikTok (secondary, keep posting while R21 allows), 3) long YouTube episodes (lower frequency).
 - Long episode: one every 2 days, max 10:00. EP05 goes out 01/12; next episode 03/12, then 05/12, ... On non-episode days the run makes only the 3 shorts (+ Reels) and spends the extra time on their quality (hook, second beat, images). The Analista may propose going back to 1 a day only if episode data justifies it (views/retention), written in research doc r012.
 - Every short: strong hook from frame 1 (R6-R11), a new image + new fact by 5-8 s (R23), no intro or set-up line, a new image or reveal at least every ~5 s to the end, ending that pays off the hook. Each batch must try to beat the previous one: the Analista compares each new short against the last batch (views, average % viewed, audience retention at 25%/40%) in r012 and the Rastreador turns what works into rules. No content made just to fill the calendar.
+
+## Order o006 (Felipe 28/11): more shorts on non-episode days, TikTok, language market
+- Non-episode days (29/11, 02/12, 04/12, ...): make 5 shorts instead of 3; every one goes to YouTube Shorts + Instagram Reels + TikTok. Episode days stay at 3 shorts. Quality first (o005 rules): never lower the standard to reach 5; a short that fails the gate is not published.
+- YouTube: Buffer takes only 2 per 24 h (R24-R25), so the extra Shorts go up through the YouTube API (tools/youtube_upload_api.py via youtube_upload.yml). The Rastreador adds the extra slots for every platform in schedule.json (from data, as usual).
+- TikTok: keeps going under R21. If after the R21 pause and a new try TikTok still gets ~0 views, the Analista writes it in r008 and production stops making TikToks (never delete published posts).
+- Language: research doc r013 (Spanish vs English market). Until r013 has a decision that Felipe has been told about, everything stays in English.
 
 ## Felipe's email orders (studio/orders.json)
 At the start of every run (production, Analista, Rastreador) read the active orders in studio/orders.json and obey them; they come from Felipe through the verified mailbox task and take priority over the defaults in this file (never over the safety limits: no passwords/keys/payments, no deleting published content, no messages to anyone but Felipe, no off-topic content). If an order conflicts with a rule in rules.json, the order wins and the rule must carry enabled:false with disabled_by.
