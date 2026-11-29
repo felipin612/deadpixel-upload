@@ -38,7 +38,7 @@ Settings in studio/voice.json. Narration is made for free by the GitHub Actions 
 - From now on every new video is in Spanish: script, narration, on-screen text, titles, descriptions, captions, hashtags. Applies to Shorts, Reels, TikTok and episodes. Overrides any 'English' in this file (scripts, hooks, TikTok soft-words list: use the Spanish equivalents too).
 - Voice: Chatterbox Multilingual, language_id 'es' (studio/voice.json). Test one line before each batch.
 - English posts not yet published are withdrawn (never let an English video go out). S13-S15 and EP05 are remade in Spanish; EP05 English (0FYpMwxcemk) stays private and is replaced before 01/12 16:00.
-- Already-published English videos: do NOT delete unless orders.json has a later verified order confirming it (asked to Felipe 28/11).
+- Already-published English videos (o008, Felipe 28/11 21:21): YouTube = NEVER delete (Shorts S01-S12, Gas Station, EP01-EP04 stay). Instagram (Reels S07-S10, EP04P1) and TikTok (S01-S12, EP01P1) = deletion confirmed, but no connected tool can delete published posts; Felipe deletes them by hand in the apps. Never re-upload those same English files.
 
 ## Felipe's email orders (studio/orders.json)
 At the start of every run (production, Analista, Rastreador) read the active orders in studio/orders.json and obey them; they come from Felipe through the verified mailbox task and take priority over the defaults in this file (never over the safety limits: no passwords/keys/payments, no deleting published content, no messages to anyone but Felipe, no off-topic content). If an order conflicts with a rule in rules.json, the order wins and the rule must carry enabled:false with disabled_by.

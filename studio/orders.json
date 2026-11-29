@@ -63,6 +63,15 @@
    "applied": "1) DESDE YA todo video nuevo en ESPAÑOL (rioplatense neutro, sin voseo marcado): guion, narración, texto en pantalla, títulos, descripciones, captions y hashtags (agregar #terror #creepypasta #ps2 #historiasdeterror #analoghorror). Vale para Shorts, Reels, TikTok y episodios. 2) Voz: Chatterbox Multilingual (gratis, MIT) con language_id 'es' (studio/voice.json); nunca ElevenLabs ni Kokoro inglés. Producción adapta tts.yml/tts.py y hace una prueba antes del lote. 3) Publicaciones en inglés programadas y aún NO publicadas: retiradas. Borradas de Buffer 28/11 21:22: EP05P1 IG (21:30), S11 IG, S12 IG, S13 IG/YT/TikTok, S14 IG/YT, S15 IG/TikTok. NO se pudieron borrar (quedan en Buffer, la producción del 29/11 debe pasarlas a borrador o borrarlas antes de su hora y reemplazarlas): S14 TikTok 6b0ace06b8ec87c6cec5d5d4 (29/11 18:00) y S15 YouTube 6b0acdf2b8ec87c6cec5c6cc (30/11 14:00). 4) S13-S15 y EP05 LAMPLIGHT se rehacen en español (misma historia, traducida y adaptada, nueva voz y render) y se publican en las franjas de schedule.json. EP05 inglés ya subido por API (0FYpMwxcemk, privado programado 01/12 16:00): antes del 01/12 reemplazarlo por la versión en español (quitarle publishAt para que siga privado; NO publicarlo en inglés). 5) BORRAR lo YA PUBLICADO (13 TikToks, Shorts S01-S12, EP01-EP04 y Gas Station en YouTube, Reels S07-S10 y EP04P1 en Instagram): NO hecho, es irreversible; se le preguntó a Felipe sí/no. Hasta un 'sí' verificado, no borrar nada publicado. 6) r013 (idioma) cerrado: decisión de Felipe = español.",
    "active": true,
    "expires": null
+  },
+  {
+   "id": "o008",
+   "date": "2026-11-28T21:21-03:00",
+   "from_message": "1a224ae4b2ca4d64",
+   "text": "No borres nada de youtube, solo instagram y tiktok.",
+   "applied": "Respuesta verificada a la pregunta sí/no de o007 punto 5. 1) YouTube: NO se borra nada publicado (Shorts S01-S12, Gas Station, EP01-EP04 quedan). EP05 inglés (0FYpMwxcemk) sigue como en o007: privado y reemplazado por la versión en español antes del 01/12. 2) Instagram (Reels S07-S10, EP04P1) y TikTok (S01-S12, EP01P1): borrado CONFIRMADO por Felipe. No se pudo hacer: ninguna herramienta conectada borra posts ya publicados (Buffer delete_post solo borra en Buffer, la red queda igual; Windsor instagram_public sin acciones; Windsor tiktok_organic solo crear video y comentarios). Se le pidió a Felipe que los borre él desde las apps de Instagram y TikTok. Si en un run futuro aparece una herramienta que borre posts publicados en IG/TikTok, usarla para esa lista (sin tocar YouTube). 3) Lo nuevo en español se publica normal en las 3 plataformas.",
+   "active": true,
+   "expires": null
   }
  ]
 }
