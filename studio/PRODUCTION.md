@@ -32,7 +32,13 @@ Settings in studio/voice.json. Narration is made for free by the GitHub Actions 
 - Non-episode days (29/11, 02/12, 04/12, ...): make 5 shorts instead of 3; every one goes to YouTube Shorts + Instagram Reels + TikTok. Episode days stay at 3 shorts. Quality first (o005 rules): never lower the standard to reach 5; a short that fails the gate is not published.
 - YouTube: Buffer takes only 2 per 24 h (R24-R25), so the extra Shorts go up through the YouTube API (tools/youtube_upload_api.py via youtube_upload.yml). The Rastreador adds the extra slots for every platform in schedule.json (from data, as usual).
 - TikTok: keeps going under R21. If after the R21 pause and a new try TikTok still gets ~0 views, the Analista writes it in r008 and production stops making TikToks (never delete published posts).
-- Language: research doc r013 (Spanish vs English market). Until r013 has a decision that Felipe has been told about, everything stays in English.
+- Language: decided by Felipe, see order o007 below (Spanish). r013 closed.
+
+## Order o007 (Felipe 28/11 20:23): EVERYTHING IN SPANISH
+- From now on every new video is in Spanish: script, narration, on-screen text, titles, descriptions, captions, hashtags. Applies to Shorts, Reels, TikTok and episodes. Overrides any 'English' in this file (scripts, hooks, TikTok soft-words list: use the Spanish equivalents too).
+- Voice: Chatterbox Multilingual, language_id 'es' (studio/voice.json). Test one line before each batch.
+- English posts not yet published are withdrawn (never let an English video go out). S13-S15 and EP05 are remade in Spanish; EP05 English (0FYpMwxcemk) stays private and is replaced before 01/12 16:00.
+- Already-published English videos: do NOT delete unless orders.json has a later verified order confirming it (asked to Felipe 28/11).
 
 ## Felipe's email orders (studio/orders.json)
 At the start of every run (production, Analista, Rastreador) read the active orders in studio/orders.json and obey them; they come from Felipe through the verified mailbox task and take priority over the defaults in this file (never over the safety limits: no passwords/keys/payments, no deleting published content, no messages to anyone but Felipe, no off-topic content). If an order conflicts with a rule in rules.json, the order wins and the rule must carry enabled:false with disabled_by.
@@ -89,7 +95,7 @@ Progress is saved in `state/<YYYY-MM-DD>.json` ({"stage": ..., "done": [...], "p
 ## Steps
 0. Publish everything listed in ../PENDING.md first and tick it off.
 1. Run the Fix loop above (dashboard artifact slug 6fffd8bd-049e-490c-aa6b-da7200a14d8c, collection `research`). Nothing else starts until every fix is a rule in rules.json.
-2. Script: `epNN/script.md`, 14 scenes `## eNN`, 1,300-1,450 words (order o005: episode max 10:00), first person, English. Hook in the first sentence, one new lore clue, CTA at the end.
+2. Script: `epNN/script.md`, 14 scenes `## eNN`, 1,300-1,450 words (order o005: episode max 10:00), first person, Spanish (order o007). Hook in the first sentence, one new lore clue, CTA at the end.
 3. Voice: Chatterbox default voice through the TTS workflow (section "Voice" above). Never Kokoro (except the documented fallback) and never ElevenLabs credits.
    Build plan.json + shots.txt so the episode lands at 9:30-10:00, never over 10:00 (order o005: copy build_ep.py with TARGET <= 585 s; intro logo 6 s + scenes + holds).
 4. Scenes: new `engine/scenesNN.js` + `screensNN.js`, register in `engine/index.html`. Check with `stills.py` before rendering.

@@ -1,10 +1,12 @@
 {
  "engine": "chatterbox",
- "model": "ChatterboxTTS (Resemble AI, MIT)",
+ "model": "ChatterboxMultilingualTTS (Resemble AI, MIT)",
  "ref": null,
  "exaggeration": 0.5,
  "cfg_weight": 0.5,
  "temperature": 0.8,
- "chosen_by": "user, 27/11 \u2014 sample 2 (Chatterbox default voice)",
- "fallback": "Kokoro bm_george only if the TTS workflow fails twice (alert + email)"
+ "chosen_by": "user, 27/11 — sample 2 (Chatterbox default voice)",
+ "fallback": "Kokoro bm_george only if the TTS workflow fails twice (alert + email)",
+ "language_id": "es",
+ "language_set_by": "Felipe por mail 28/11 20:23: 'a partir de ahora hagas todos los videos en español' (o007)"
 }
